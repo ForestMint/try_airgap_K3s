@@ -21,9 +21,11 @@ $ vagrant ssh
 
 $ sudo curl -Lo /usr/local/bin/k3s https://github.com/k3s-io/k3s/releases/download/v1.33.3%2Bk3s1/k3s
 $ sudo chmod +x /usr/local/bin/k3s
+$ file /usr/local/bin/k3s
 
 $ curl -Lo install.sh https://get.k3s.io
 $ chmod +x install.sh
+$ file install.sh
 
 # isolate your VM from the internet by the mean you like to make sure the script install.sh will be able to make no call to resource accessible through the internet
 
@@ -41,3 +43,5 @@ $ INSTALL_K3S_SKIP_DOWNLOAD=true ./install.sh
 ###########################################################################################################
 
 $ sudo systemctl status k3s
+
+$ k3s --version
