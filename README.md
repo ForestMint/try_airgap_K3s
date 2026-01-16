@@ -19,7 +19,8 @@ $ vagrant ssh
 #       Run the following commands tha majority of which are from https://docs.k3s.io/installation/airgap #
 ###########################################################################################################
 
-$ sudo curl -Lo /usr/local/bin/k3s https://github.com/k3s-io/k3s/releases/download/v1.33.3%2Bk3s1/k3s
+# get the binary from https://github.com/k3s-io/k3s/releases/tag/v1.30.0%2Bk3s1
+$ sudo curl -Lo /usr/local/bin/k3s https://github.com/k3s-io/k3s/releases/download/v1.30.0%2Bk3s1/k3s
 $ sudo chmod +x /usr/local/bin/k3s
 $ file /usr/local/bin/k3s
 
@@ -45,3 +46,6 @@ $ INSTALL_K3S_SKIP_DOWNLOAD=true ./install.sh
 $ sudo systemctl status k3s
 
 $ k3s --version
+# should print
+#k3s version v1.30.0+k3s1 (14549535)
+#go version go1.22.2
